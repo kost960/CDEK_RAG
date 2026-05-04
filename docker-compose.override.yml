@@ -1,0 +1,5 @@
+services:
+  api:
+    volumes:
+      - ./app:/app/app
+      - ./data:/app/data:ro
